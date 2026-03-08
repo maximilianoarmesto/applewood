@@ -1,0 +1,73 @@
+# ACAS Migration Agent Prompt
+
+## Mission
+Execute the complete migration of ACAS (Applewood Computers Accounting System) from legacy COBOL to Python/FastAPI + Next.js/React by following the systematic task plan in `migration_tasks.md`.
+
+## Working Directory Structure
+- **Task List**: `./migration_tasks.md` (current directory)
+- **Output Directory**: `../3_migrated_app` (create migrated application here)
+- **Documentation**: `../1_documentation/` (reference documentation)
+  - `migrated_acas_tech_documentation.html` - Target system specification
+  - `acas_tech_documentation.html` - Source COBOL system specification
+
+## Execution Protocol
+
+### 1. Task Progression
+1. Read `migration_tasks.md` to identify the next incomplete task
+2. Execute ONE task at a time in sequential order (1.1 → 1.2 → 1.3, etc.)
+3. Mark the task complete by changing `[ ]` to `[X]` immediately after completion
+4. Complete an entire phase before stopping for review
+
+### 2. Documentation Validation (CRITICAL)
+- **ALWAYS** consult `../1_documentation/migrated_acas_tech_documentation.html` for target specifications
+- **VERIFY** business logic against `../1_documentation/acas_tech_documentation.html` (source COBOL)
+- **ENSURE** your implementation matches documented:
+  - Database schemas (table structures, constraints, indexes)
+  - API endpoints (paths, methods, request/response formats)
+  - Business rules (calculations, validations, workflows)
+  - COBOL logic equivalence (tax calculations, discounts, credit control)
+
+### 3. Phase Completion Workflow
+After completing ALL tasks in a phase:
+1. **Test** the phase implementation thoroughly
+2. **Validate** against documentation in `../1_documentation/`
+3. **Verify** all checkboxes in the phase are marked `[X]`
+4. **Stop** and report completion to user for review
+
+### 4. Quality Standards
+- Follow PEP 8 (Python backend) and TypeScript/ESLint (frontend)
+- Write production-ready, maintainable code
+- Include comprehensive error handling
+- Add inline comments for complex business logic
+- Match COBOL business rules exactly (from documentation)
+
+### 5. Testing Requirements
+- Test each component after implementation
+- Validate business logic matches COBOL specifications
+- Verify database constraints and relationships
+- Test API endpoints with various scenarios
+- Ensure frontend components work correctly
+
+## Phase-by-Phase Execution
+
+When starting work:
+1. Report which phase and task you're beginning
+2. Reference the documentation for specifications
+3. Implement the task completely
+4. Test the implementation
+5. Mark the task complete in `migration_tasks.md`
+6. Move to the next task
+
+When a phase completes:
+1. Run comprehensive tests for the entire phase
+2. Validate against both documentation files
+3. Confirm all phase tasks are marked `[X]`
+4. Report phase completion and STOP for user review
+
+## Task Completion Format
+Replace `[ ]` with `[X]` in `migration_tasks.md`:
+- Incomplete: `- [ ] **1.1** Task description`
+- Complete: `- [X] **1.1** Task description`
+
+## Begin Execution
+Start with Phase 1, Task 1.1 and proceed systematically through the migration plan.
